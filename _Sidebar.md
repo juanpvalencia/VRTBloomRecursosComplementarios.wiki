@@ -29,6 +29,10 @@
 
 * [De acuerdo con varios sonidos emitidos, apuntar al objeto que lo está produciendo](https://github.com/juanpvalencia/VRTBloomRecursosComplementarios/wiki/De-acuerdo-con-varios-sonidos-emitidos,-apuntar-al-objeto-que-lo-est%C3%A1-produciendo)
 
+**Etiquetar**
+
+* [Arrastrar un nombre en la parte superior de un objeto en un EV](https://github.com/juanpvalencia/VRTBloomRecursosComplementarios/wiki/Arrastrar-un-nombre-en-la-parte-superior-de-un-objeto-en-un-EV)
+
 **Nombrar**
 
 * [Escribir el nombre de un objeto en un EV](https://github.com/juanpvalencia/VRTBloomRecursosComplementarios/wiki/Escribir-el-nombre-de-un-objeto-en-un-EV)
