@@ -11,3 +11,5 @@
 * [Dado un conjunto de elementos 3D distribuidos, recoger uno o varios elementos de acuerdo con un criterio](https://github.com/juanpvalencia/VRTBloomRecursosComplementarios/wiki/Dado-un-conjunto-de-elementos-3D-distribuidos,-recoger-uno-o-varios-elementos-de-acuerdo-con-un-criterio)
 
 * [Tocar con la mano virtual uno o varios objetos dado un patrón o comando](https://github.com/juanpvalencia/VRTBloomRecursosComplementarios/wiki/Tocar-con-la-mano-virtual-uno-o-varios-objetos-dado-un-patr%C3%B3n-o-comando)
+
+* [Tocar un conjunto de objetos con otro de acuerdo con un criterio](https://github.com/juanpvalencia/VRTBloomRecursosComplementarios/wiki/Tocar-un-conjunto-de-objetos-con-otro-de-acuerdo-con-un-criterio)
