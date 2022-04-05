@@ -5,6 +5,7 @@
 **Entrega 1**
 
 * [Documentación](https://github.com/alejandromeloUnicauca/GestionCirugias/wiki/Documentacion)
+https://github.com/juanpvalencia/VRTBloomRecursosComplementarios/wiki/Arrastrar-un-Objeto-Virtual-a-otro-de-acuerdo-con-un-criterio
 * [User Story Mapping](https://github.com/alejandromeloUnicauca/GestionCirugias/wiki/StoryMapping)
 * [Arquitectura](https://github.com/alejandromeloUnicauca/GestionCirugias/wiki/Arquitectura)
 
