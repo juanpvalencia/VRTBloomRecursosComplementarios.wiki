@@ -1,4 +1,4 @@
-# **Descripción **
+# **Descripción**
 
 La acción llevará el nombre de acción que ingrese el desarrollador en el inspector. Esta acción instanciará dos objetos en la escena, un objeto arrastrable de acuerdo con el modelo del objeto arrastrable dado en el inspector, el cual podrá ser arrastrado con las manos virtuales, y un objeto destino, el cual tendrá el nombre del objeto destino y se crea el objeto de acuerdo con el modelo del objeto. Cuando la persona que interactúa atrapa con su mano el objeto arrastrable y lo lleva (hasta juntarlo, tocarlo) hacia el objeto destino, se ejecutarán los eventos configurados por el desarrollador. 
 
