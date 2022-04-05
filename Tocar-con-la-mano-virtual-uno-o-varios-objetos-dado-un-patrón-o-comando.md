@@ -4,7 +4,7 @@ Esta acción tendrá el nombre acción que ingrese el desarrollador en el inspec
 
  
 
-**# Atributos** 
+# **Atributos**
 
 1. Nombre Acción: Es el nombre que tendrá el GameObject de la acción y el nombre que se mostrará al validar la acción y al final en el panel de resultados junto al porcentaje de aciertos y desaciertos 
 
