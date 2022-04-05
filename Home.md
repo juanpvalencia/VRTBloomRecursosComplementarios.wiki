@@ -3,6 +3,8 @@
 # **Equipo:** 
  SNAJ
 
+# **Titulo**
+
 # **Integrantes**
 * Sandra Pisamina Velasco    - Analista
 * Luis Carlos Ruiz           - Arquitecto
