@@ -18,3 +18,5 @@
 * [Observar un mapa en el cual se encuentre la ubicación de un objeto](https://github.com/juanpvalencia/VRTBloomRecursosComplementarios/wiki/Observar-un-mapa-en-el-cual-se-encuentre-la-ubicaci%C3%B3n-de-un-objeto)
 
 * [Visualizar una imagen para encontrar un lugar en un Entorno Virtual](https://github.com/juanpvalencia/VRTBloomRecursosComplementarios/wiki/Visualizar-una-imagen-para-encontrar-un-lugar-en-un-Entorno-Virtual)
+
+* [Recoger un objeto en una posición determinada de un EV](https://github.com/juanpvalencia/VRTBloomRecursosComplementarios/wiki/Recoger-un-objeto-en-una-posici%C3%B3n-determinada-de-un-EV)
