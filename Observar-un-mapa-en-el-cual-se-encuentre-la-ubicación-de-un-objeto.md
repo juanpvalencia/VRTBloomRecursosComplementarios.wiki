@@ -6,13 +6,13 @@ Esta acción tendrá el nombre acción configurado por el desarrollador. Instanc
 
 # **Atributos** 
 
-Nombre Acción: Es el nombre que tendrá el GameObject de la acción  
+1. Nombre Acción: Es el nombre que tendrá el GameObject de la acción  
 
-Porcentaje de aprobación: No tiene porcentaje de aprobación 
+1. Porcentaje de aprobación: No tiene porcentaje de aprobación 
 
-Objetos Observar en un mapa 
+1. Objetos Observar en un mapa 
 
-Canvas: Es el mapa que va a ser visualizado (por defecto)   
+* Canvas: Es el mapa que va a ser visualizado (por defecto)   
 
  
 
