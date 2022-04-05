@@ -1,8 +1,8 @@
 ¡Bienvenidos a la wiki del proyecto VRTBloom!
 
 # **Integrantes:** 
-Santiago Andrés Aragón Guzmán
-Juan Pablo Valencia Rosada
+* Santiago Andrés Aragón Guzmán
+* Juan Pablo Valencia Rosada
 
 # **Descripción**
 
