@@ -12,17 +12,17 @@ La acción llevará el nombre de acción que ingrese el desarrollador en el insp
 
 1. **Objeto Arrastrable** 
 
-1. * **Nombre del objeto arrastrable:** Es el nombre que se le asignará al GameObject  
+ * **Nombre del objeto arrastrable:** Es el nombre que se le asignará al GameObject  
 
-1. * **Modelo del objeto arrastrable:** Puede ser un Prefab o un objeto de la escena, se instanciará un nuevo objeto que podrá ser cogido con las manos virtuales 
+ * **Modelo del objeto arrastrable:** Puede ser un Prefab o un objeto de la escena, se instanciará un nuevo objeto que podrá ser cogido con las manos virtuales 
 
-1. **Objeto Destino**
+4. **Objeto Destino**
 
  * **Nombre del objeto destino:** Es el nombre que se le asignará al GameObject destino 
 
  * **Modelo del objeto destino:** Puede ser un Prefab o un objeto de la escena, se instanciará un nuevo objeto, por defecto no se puede coger con las manos virtuales, no obstante, es posible agregar el componente “OVRGrabbable” desde el inspector para que pueda ser cogido por las manos virtuales 
 
-1. **Eventos** 
+5. **Eventos** 
 
 * Los eventos se ejecutan cuando el objeto arrastrable toca (colisiona) contra el objeto destino, no influye la forma en que choquen, se detecta que ambos objetos han colisionado entre si para ejecutar los eventos agregados en el inspector 
 
