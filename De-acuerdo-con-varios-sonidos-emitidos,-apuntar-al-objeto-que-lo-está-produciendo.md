@@ -19,7 +19,7 @@ Esta acción se puede usar en el caso en que una actividad requiera que el estud
 1. Sonidos del objeto que debe seleccionar: Debe agregar uno o varios sonidos para que el estudiante apunte al objeto que hace esos sonidos 
 
 
-1. Objeto Seleccionable 
+1. Objeto Seleccionable: 
 
  
 * Nombre del objeto seleccionable: Es el nombre que se le asignará al GameObject  
