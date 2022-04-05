@@ -3,7 +3,7 @@
 Esta acción tendrá el nombre acción y podrá instanciar la cantidad de objetos recogibles que el desarrollador requiera. Cada objeto recogible tendrá el nombre del objeto recogible con su respectiva descripción y será una instancia del objeto 3D que se haya ingresado en el inspector, además cada objeto debe ser configurado como correcto o no de acuerdo con el criterio del desarrollador. Cuando el estudiante lo crea necesario podrá acercarse al objeto “Validar Acción” para verificar si aprobó la acción o no, para ello el sistema identifica si el estudiante cogió (con la mano virtual) los objetos recogibles, de acuerdo a la cantidad de objetos correctos se sacará un porcentaje, el cual si es mayor que el porcentaje de aprobado entonces se dará por aprobada la acción, se mostrará el mensaje de éxito y se reproducirá el sonido acción aprobada, en caso de no ser aprobada se mostrará el porcentaje de aciertos y desaciertos. 
 
  
-# **Atributos **
+# **Atributos**
 
 1. Nombre Acción: Es el nombre que tendrá el GameObject de la acción y el nombre que se mostrará al validar la acción y al final en el panel de resultados junto al porcentaje de aciertos y desaciertos 
 
