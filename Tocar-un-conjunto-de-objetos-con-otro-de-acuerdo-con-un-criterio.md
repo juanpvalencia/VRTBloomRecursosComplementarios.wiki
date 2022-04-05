@@ -18,7 +18,7 @@ La acción llevará el nombre acción que se ingrese en el inspector. Esta acci�
 
 * Eventos Caso Incorrecto: Estos eventos se ejecutan cada vez que un objeto arrastrable no correcto colisiona con el objeto destino 
 
-1. Objeto Tocable 
+4. Objeto Tocable 
 
 * Nombre del objeto tocable: Es el nombre que se le asignará al GameObject  
 
