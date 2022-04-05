@@ -26,3 +26,5 @@
 **Identificar**
 
 * [Distinguir/Escoger un objeto entre varios mostrados de acuerdo con el criterio](https://github.com/juanpvalencia/VRTBloomRecursosComplementarios/wiki/Distinguir-(escoger)un-objeto-entre-varios-mostrados-de-acuerdo-con-el-criterio)
+
+* [De acuerdo con varios sonidos emitidos, apuntar al objeto que lo está produciendo](https://github.com/juanpvalencia/VRTBloomRecursosComplementarios/wiki/De-acuerdo-con-varios-sonidos-emitidos,-apuntar-al-objeto-que-lo-est%C3%A1-produciendo)
