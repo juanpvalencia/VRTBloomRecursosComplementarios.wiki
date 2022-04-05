@@ -33,6 +33,8 @@
 
 * [Arrastrar un nombre en la parte superior de un objeto en un EV](https://github.com/juanpvalencia/VRTBloomRecursosComplementarios/wiki/Arrastrar-un-nombre-en-la-parte-superior-de-un-objeto-en-un-EV)
 
+* [De acuerdo con un conjunto de etiquetas asignarlas al objeto que corresponde](https://github.com/juanpvalencia/VRTBloomRecursosComplementarios/wiki/De-acuerdo-con-un-conjunto-de-etiquetas-asignarlas-al-objeto-que-corresponde)
+
 **Nombrar**
 
 * [Escribir el nombre de un objeto en un EV](https://github.com/juanpvalencia/VRTBloomRecursosComplementarios/wiki/Escribir-el-nombre-de-un-objeto-en-un-EV)
