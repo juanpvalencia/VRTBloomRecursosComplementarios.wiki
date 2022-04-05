@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home](https://github.com/juanpvalencia/VRTBloomRecursosComplementarios/wiki/wiki)
+* [Home](https://github.com/juanpvalencia/VRTBloomRecursosComplementarios/wiki/)
 
 **Elegir**
 
