@@ -22,3 +22,7 @@
 * [Recoger un objeto en una posición determinada de un EV](https://github.com/juanpvalencia/VRTBloomRecursosComplementarios/wiki/Recoger-un-objeto-en-una-posici%C3%B3n-determinada-de-un-EV)
 
 * [Ubicar un objeto siguiendo un sonido](https://github.com/juanpvalencia/VRTBloomRecursosComplementarios/wiki/Ubicar-un-objeto-siguiendo-un-sonido)
+
+**Identificar**
+
+* [Distinguir/Escoger un objeto entre varios mostrados de acuerdo con el criterio](https://github.com/juanpvalencia/VRTBloomRecursosComplementarios/wiki/Distinguir-(escoger)un-objeto-entre-varios-mostrados-de-acuerdo-con-el-criterio)
