@@ -20,3 +20,5 @@
 * [Visualizar una imagen para encontrar un lugar en un Entorno Virtual](https://github.com/juanpvalencia/VRTBloomRecursosComplementarios/wiki/Visualizar-una-imagen-para-encontrar-un-lugar-en-un-Entorno-Virtual)
 
 * [Recoger un objeto en una posición determinada de un EV](https://github.com/juanpvalencia/VRTBloomRecursosComplementarios/wiki/Recoger-un-objeto-en-una-posici%C3%B3n-determinada-de-un-EV)
+
+* [Ubicar un objeto siguiendo un sonido](https://github.com/juanpvalencia/VRTBloomRecursosComplementarios/wiki/Ubicar-un-objeto-siguiendo-un-sonido)
