@@ -3,7 +3,6 @@
 # **Equipo:** 
  SNAJ
 
-# **Titulo**
 
 # **Integrantes**
 * Sandra Pisamina Velasco    - Analista
