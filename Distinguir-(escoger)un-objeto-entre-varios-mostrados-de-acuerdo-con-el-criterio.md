@@ -9,13 +9,13 @@ Esta acción se puede usar en el caso en que una actividad requiera que el estud
 # **Atributos**
  
 
-1. * Nombre Acción: Es el nombre que tendrá el GameObject de la acción y el nombre que se mostrará al validar la acción y al final en el panel de resultados junto al porcentaje de aciertos y desaciertos 
+1. Nombre Acción: Es el nombre que tendrá el GameObject de la acción y el nombre que se mostrará al validar la acción y al final en el panel de resultados junto al porcentaje de aciertos y desaciertos 
 
-1. * Porcentaje de aprobación: Es el porcentaje con el cual se asume que se aprueba la acción, por defecto se establece en 100% lo cual indica que lo cual indica que al etiquetar el objeto se aprobará la acción 
+1. Porcentaje de aprobación: Es el porcentaje con el cual se asume que se aprueba la acción, por defecto se establece en 100% lo cual indica que lo cual indica que al etiquetar el objeto se aprobará la acción 
 
-1. * Mensaje éxito: Este mensaje se muestra al momento de validar la acción, en caso de que la acción sea aprobada en el mismo panel se mostrará el mensaje ingresado 
+1. Mensaje éxito: Este mensaje se muestra al momento de validar la acción, en caso de que la acción sea aprobada en el mismo panel se mostrará el mensaje ingresado 
 
-1. * Sonido Acción aprobada: Es el sonido que se reproduce en el momento que el aprendiz apruebe la acción 
+1. Sonido Acción aprobada: Es el sonido que se reproduce en el momento que el aprendiz apruebe la acción 
 
 
 1. Objetos ‘Recoger un objeto’ 
