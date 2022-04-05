@@ -12,9 +12,9 @@ La acción llevará el nombre de acción que ingrese el desarrollador en el insp
 
 1. **Objeto Arrastrable** 
 
- * **Nombre del objeto arrastrable:** Es el nombre que se le asignará al GameObject  
+1. * **Nombre del objeto arrastrable:** Es el nombre que se le asignará al GameObject  
 
- * **Modelo del objeto arrastrable:** Puede ser un Prefab o un objeto de la escena, se instanciará un nuevo objeto que podrá ser cogido con las manos virtuales 
+1. * **Modelo del objeto arrastrable:** Puede ser un Prefab o un objeto de la escena, se instanciará un nuevo objeto que podrá ser cogido con las manos virtuales 
 
 1. **Objeto Destino**
 
