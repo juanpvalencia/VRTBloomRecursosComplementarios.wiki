@@ -8,3 +8,4 @@
 
 * [Apuntar con el control virtual a un conjunto de elementos virtuales dado un patrón o comando](https://github.com/juanpvalencia/VRTBloomRecursosComplementarios/wiki/Apuntar-con-el-control-virtual-a-un-conjunto-de-elementos-virtuales-dado-un-patrón-o-comando)
 
+* [Dado un conjunto de elementos 3D distribuidos, recoger uno o varios elementos de acuerdo con un criterio](https://github.com/juanpvalencia/VRTBloomRecursosComplementarios/wiki/Dado-un-conjunto-de-elementos-3D-distribuidos,-recoger-uno-o-varios-elementos-de-acuerdo-con-un-criterio)
