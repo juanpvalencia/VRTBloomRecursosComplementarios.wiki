@@ -15,3 +15,4 @@
 * [Tocar un conjunto de objetos con otro de acuerdo con un criterio](https://github.com/juanpvalencia/VRTBloomRecursosComplementarios/wiki/Tocar-un-conjunto-de-objetos-con-otro-de-acuerdo-con-un-criterio)
 
 **Localizar**
+* [Observar un mapa en el cual se encuentre la ubicación de un objeto](https://github.com/juanpvalencia/VRTBloomRecursosComplementarios/wiki/Observar-un-mapa-en-el-cual-se-encuentre-la-ubicaci%C3%B3n-de-un-objeto)
