@@ -6,6 +6,10 @@
 * Sandra Milena Roa Martinez
 * Hendrys Fabian Tobar
 
+Programa de Ingeniería de Sistemas
+Facultad de Ingeniería Electrónica y Telecomunicaciones
+Universidad del Cauca
+
 # **Descripción**
 
 Este manual interactivo se realiza con el objetivo de describir el listado de los verbos seleccionados de la taxonomía de Bloom. Cada uno de los verbos cuenta con un conjunto de acciones.  
