@@ -3,6 +3,8 @@
 # **Integrantes:** 
 * Santiago Andrés Aragón Guzmán
 * Juan Pablo Valencia Rosada
+* Sandra Milena Roa Martinez
+* Hendrys Fabian Tobar
 
 # **Descripción**
 
